@@ -71,7 +71,7 @@ A computer-delivered IELTS practice platform — Cambridge Reading / Listening /
 ### 🔬 Published CVEs
 
 <details>
-<summary><b>Full table — 13 CVEs across Planka, Shiori, Netmaker, Rundeck, Plainpad, Grafana, changedetection.io, Hi.Events, Monica, BookLore</b></summary>
+<summary><b>Full table — CVEs across Planka, Shiori, Netmaker, Rundeck, Plainpad, Grafana, changedetection.io, Hi.Events, Monica, BookLore</b></summary>
 
 <br/>
 
